@@ -33,4 +33,10 @@ The tag bar works as follow (as example of the image):
 when pressing keys it will show below a list of possible tags that start with the given prefix. When a list of tags are suggested:
 - Pressing `tab` will complete the prefix to the max common prefix from all suggested tags.
 - Pressing `tab` after having the maximal common prefix, the app will navigate over the suggested tags (`tab` -> next, `Shift`+`tab` -> previous).
-- While highlighting tags, the content will start appearing above, 
+- While highlighting tags, the content will start appearing above in the list. Once it appears you can use the arrows `Up` `Down` to select content.
+- When a content is highlighted, pressing `Enter` will "process` the content (if is `TEXT` will copy to the clipboard, if it is a `COMMAND` will execute it, etc).
+
+
+## Editing / deleting content
+
+For editing content, you can highlight the content (as described above)  you want to edit / delete and then pressing `Ctrl`+`Shift`+`Enter` will open the `Content Editor` which allows you to change it or delete it.
