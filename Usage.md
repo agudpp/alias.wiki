@@ -1,3 +1,5 @@
+# General Usage
+
 ## Starting / closing the app
 The app can be executed on start ([win](https://support.microsoft.com/en-us/windows/change-which-apps-run-automatically-at-startup-in-windows-10-9115d841-735e-488d-e749-9ba301d441e6) for example) or manually just executing on the `qt_client`.
 Note that in order to start the app hidden you must call the app with the `--hidden` argument (`<alias_folder>/qt_client --hidden`).
@@ -40,3 +42,10 @@ when pressing keys it will show below a list of possible tags that start with th
 ## Editing / deleting content
 
 For editing content, you can highlight the content (as described above)  you want to edit / delete and then pressing `Ctrl`+`Shift`+`Enter` will open the `Content Editor` which allows you to change it or delete it.
+
+# Behavior
+
+- Every content is added with tags, these tags are used to reference the content.
+- Multiple contents can have similar tags.
+- Once a tag is selected (when searching for contents) the list of `suggested` tags are only those from the list of all tags that contents with already selected tags are. In other words, selected tags works as filters. 
+
